@@ -1,0 +1,7 @@
+{
+  "name": "Eğlence Fabrikası",
+  "description": "Çocuklar için sembol çözme, hafıza oyunu, zıplama oyunu ve yapay zeka destekli karakter oluşturma uygulaması.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
